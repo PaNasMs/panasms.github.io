@@ -7,7 +7,11 @@ Google, GitHub and Dropbox setup guides, and documents the Raspberry Pi 5 build 
 project runs on. English is the default language. Russian and Ukrainian have their own
 URLs under `/ru/` and `/uk/`.
 
-Pages work without JavaScript. Scripts add screenshot controls, command copying and
+The home pages and installation guide load the Stable version from
+`/updates/channels/current/stable.json`. If JavaScript is off or the catalog is
+unavailable, the pages still link to the latest GitHub release.
+
+Scripts add screenshot controls, command copying and
 optional Google Analytics 4. No Google tag or analytics request is loaded before the
 visitor opts in. Fonts are local system fonts; advertising features are disabled.
 
@@ -96,7 +100,7 @@ Disks and arrays were recaptured on October 9 with stable 0.2.15.
 ## Hardware build page
 
 `pages/rpi-radxa-penta.html` describes my NAS: Raspberry Pi 5, Radxa Penta
-SATA HAT, four 2.5-inch drives and the NFP1315-51A-marked 128×64 OLED. The OLED section records the tested zero-offset SSD1306-compatible setup without claiming an independently identified controller IC. The power section documents my lifted positive DC connector contact, Pololu on-only button and final GPIO25 power-off support in stable 0.2.31. The page uses a consistent first-person voice and English-localized power diagrams, supported by an English wiring table. The PC817 shutdown-request extension is an unbuilt proposal with an optional software handler in 0.2.32 Testing builds; its physical circuit remains untested. The photos illustrate assembly stages. The pin tables
+SATA HAT, four 2.5-inch drives and the NFP1315-51A-marked 128×64 OLED. The OLED section records the tested zero-offset SSD1306-compatible setup without claiming an independently identified controller IC. The power section documents my lifted positive DC connector contact, Pololu on-only button and final GPIO25 power-off support in Stable. The page uses a consistent first-person voice and English-localized power diagrams, supported by an English wiring table. The PC817 shutdown-request extension is an unbuilt proposal with an optional software handler in Stable. Its physical circuit remains untested. The photos illustrate assembly stages. The pin tables
 are what governs electrical connections. Never publish original desktop photos, serial
 numbers, monitor content or private hardware notes. CAD files are not included yet.
 

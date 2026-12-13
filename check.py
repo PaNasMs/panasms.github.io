@@ -39,6 +39,13 @@ class Page(HTMLParser):
 pages = {p.resolve(): Page(p) for p in ROOT.rglob('index.html')}
 assert len(pages) == 10
 assert (ROOT / 'googleb68279be115e9c18.html').read_bytes() == (ROOT.parent / 'googleb68279be115e9c18.html').read_bytes()
+for path in ('', 'ru', 'uk', 'docs/setup/install'):
+    html = (ROOT / path / 'index.html').read_text()
+    assert html.count('data-stable') == (1 if path == 'docs/setup/install' else 2), path
+    assert 'stable.js"' in html and 'https://github.com/PaNasMs/panasms/releases/latest' in html, path
+    assert 'panasms/releases/tag/' not in html, path
+    if path == 'docs/setup/install':
+        assert '0.2.34' in html and '0.2.35' in html
 canonicals = set()
 titles = set()
 descriptions = set()
