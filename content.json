@@ -1,15 +1,15 @@
 {
   "en": {
     "title": "PaNasMs | DIY NAS software for Raspberry Pi and Linux",
-    "description": "Build and manage a DIY NAS on Raspberry Pi 5 or supported Linux PCs. PaNasMs brings storage, files, users and network settings into one browser panel.",
+    "description": "PaNasMs is a web panel for a DIY NAS on Raspberry Pi 5 or a supported x64 Linux PC. Manage disks, files, users and apps in your browser.",
     "navFeatures": "Explore",
     "navInstall": "Get started",
     "language": "Language",
     "skip": "Skip to content",
     "github": "View on GitHub",
     "eyebrow": "Pavlo's NAS Management System",
-    "heroTitle": "Your DIY NAS.\nWithin reach.",
-    "heroText": "A browser-based home for your DIY NAS on a Raspberry Pi or an x64 Linux machine. Manage storage, files, people and apps from your computer or phone.",
+    "heroTitle": "NAS software for Raspberry Pi 5 and Linux PCs.",
+    "heroText": "PaNasMs runs on Raspberry Pi 5 or a supported x64 Linux PC. Use its web panel to manage disks, files, users and apps.",
     "explore": "Take a look inside",
     "status": "Stable 0.2.31 is available",
     "heroCaption": "The new Home desktop · live widgets, shortcuts and background tasks",
@@ -18,7 +18,7 @@
     "introText": "From moving a folder to checking a disk, each part of PaNasMs has a clear job. Here is what you can do today.",
     "enlarge": "Enlarge screenshot",
     "close": "Close screenshot",
-    "imageNote": "Real English UI screenshots captured on October 4, 2026 during the 0.2.15 release cycle. Desktop and 390 px mobile views, with light and dark themes. Some views are cropped to protect account details and device identifiers. Screenshots illustrate the interface; they do not show every feature described here. Files and Disks and arrays were recaptured on October 9 with stable 0.2.15; account addresses and hardware serial numbers are redacted.",
+    "imageNote": "Screenshots show the English interface in version 0.2.15. Account details and device identifiers are hidden.",
     "features": [
       {
         "id": "files",
@@ -219,15 +219,15 @@
   },
   "ru": {
     "title": "PaNasMs — программа для DIY NAS на Raspberry Pi и Linux",
-    "description": "Соберите домашний NAS на Raspberry Pi 5 или поддерживаемом ПК с Linux и управляйте им через браузер. Диски, файлы, пользователи и сеть — в одной панели.",
+    "description": "PaNasMs помогает управлять домашним NAS на Raspberry Pi 5 или поддерживаемом ПК x64 с Linux. Диски, файлы, пользователи и приложения доступны через браузер.",
     "navFeatures": "Возможности",
     "navInstall": "С чего начать",
     "language": "Язык",
     "skip": "К содержимому",
     "github": "Открыть GitHub",
     "eyebrow": "Pavlo's NAS Management System",
-    "heroTitle": "Ваш DIY NAS.\nВсё под рукой.",
-    "heroText": "Ваш DIY NAS в браузере — на Raspberry Pi или компьютере x64 с Linux. Управляйте хранилищем, файлами, пользователями и приложениями с компьютера или телефона.",
+    "heroTitle": "Программа для NAS на Raspberry Pi 5 и ПК с Linux.",
+    "heroText": "PaNasMs работает на Raspberry Pi 5 или поддерживаемом ПК x64 с Linux. Управляйте дисками, файлами, пользователями и приложениями через браузер.",
     "explore": "Посмотреть возможности",
     "status": "Доступна стабильная версия 0.2.31",
     "heroCaption": "Новый рабочий стол Home · виджеты, ярлыки и фоновые задачи",
@@ -236,7 +236,7 @@
     "introText": "Переместить папку или проверить диск — у каждого раздела PaNasMs своя понятная задача. Вот что уже можно делать.",
     "enlarge": "Увеличить скриншот",
     "close": "Закрыть скриншот",
-    "imageNote": "Реальные скриншоты английского интерфейса от 4 октября 2026 года, сделанные при подготовке 0.2.15. Десктоп и мобильный экран шириной 390 px, светлая и тёмная темы. Некоторые изображения обрезаны для защиты данных аккаунтов и идентификаторов устройств. Скриншоты показывают интерфейс, а не все описанные возможности. Files и управление дисками и массивами пересняты 9 октября на стабильной 0.2.15; адреса аккаунтов и серийные номера скрыты.",
+    "imageNote": "Скриншоты показывают английский интерфейс версии 0.2.15. Данные аккаунтов и идентификаторы устройств скрыты.",
     "features": [
       {
         "id": "files",
@@ -437,15 +437,15 @@
   },
   "uk": {
     "title": "PaNasMs — програма для DIY NAS на Raspberry Pi та Linux",
-    "description": "Створіть домашній NAS на Raspberry Pi 5 або підтримуваному ПК з Linux. Керуйте дисками, файлами, користувачами й мережею в одній вебпанелі.",
+    "description": "PaNasMs допомагає керувати домашнім NAS на Raspberry Pi 5 або підтримуваному ПК x64 з Linux. Диски, файли, користувачі та застосунки доступні у браузері.",
     "navFeatures": "Можливості",
     "navInstall": "Як почати",
     "language": "Мова",
     "skip": "До вмісту",
     "github": "Відкрити GitHub",
     "eyebrow": "Pavlo's NAS Management System",
-    "heroTitle": "Ваш DIY NAS.\nУсе під рукою.",
-    "heroText": "Ваш DIY NAS у браузері — на Raspberry Pi або комп’ютері x64 із Linux. Керуйте сховищем, файлами, користувачами й застосунками з комп’ютера або телефона.",
+    "heroTitle": "Програма для NAS на Raspberry Pi 5 і ПК з Linux.",
+    "heroText": "PaNasMs працює на Raspberry Pi 5 або підтримуваному ПК x64 з Linux. Керуйте дисками, файлами, користувачами та застосунками через браузер.",
     "explore": "Переглянути можливості",
     "status": "Доступна стабільна версія 0.2.31",
     "heroCaption": "Новий робочий стіл Home · віджети, ярлики й фонові завдання",
@@ -454,7 +454,7 @@
     "introText": "Перемістити папку чи перевірити диск — кожен розділ PaNasMs має зрозуміле завдання. Ось що вже можна робити.",
     "enlarge": "Збільшити скриншот",
     "close": "Закрити скриншот",
-    "imageNote": "Реальні знімки англійського інтерфейсу від 4 жовтня 2026 року, зроблені під час підготовки 0.2.15. Десктоп і мобільний екран шириною 390 px, світла й темна теми. Деякі знімки обрізані для захисту даних облікових записів та ідентифікаторів пристроїв. Знімки ілюструють інтерфейс, а не всі описані можливості. Files і керування дисками та масивами перезняті 9 жовтня на стабільній 0.2.15; адреси акаунтів і серійні номери приховані.",
+    "imageNote": "Знімки показують англомовний інтерфейс версії 0.2.15. Дані облікових записів та ідентифікатори пристроїв приховано.",
     "features": [
       {
         "id": "files",
