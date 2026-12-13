@@ -8,7 +8,7 @@
 <p>The installer does not format disks or create a new administrator. On Raspberry Pi 5, the independent cooling and SMART monitoring package is installed automatically with its dependencies. Disk-bay fan control starts disabled: select the correct wiring and fan type under <strong>Settings → Disk subsystem → Advanced settings</strong>. The installer does not add a Raspberry Pi OS package repository to Armbian.</p>
 <p>Cloud images often have SSH-key access only. Set a password for your existing administrator with <code>sudo passwd "$USER"</code> before signing in to PaNasMs. You do not need to enable SSH password authentication.</p>
 <h2 id="install">1. Paste the installation command</h2>
-<p><strong>Stable 0.2.31 is available.</strong> The default command installs from the signed stable channel. See the <a href="https://github.com/PaNasMs/panasms/releases/tag/v0.2.31">release notes</a> for validated platforms and limitations.</p>
+<p>The installer selects <strong data-stable>Stable</strong> by default. See the <a href="https://github.com/PaNasMs/panasms/releases/latest">latest release notes</a>.</p>
 <pre><code>curl -fsSL https://panasms.github.io/updates/install.sh | sudo bash</code></pre>
 <p>Enter your Linux password if requested. Nothing appears while you type a sudo password; this is normal. Leave the terminal open until the installer reports success and prints the panel address.</p>
 <p>The installer checks the OS, architecture, available space and port, verifies the signed catalog and package checksum, then uses APT to install PaNasMs and dependencies, including mdadm for RAID, filesystem and SMART tools, Samba and NFS. It waits up to 60 seconds for the panel to become healthy before reporting success.</p>
@@ -30,7 +30,12 @@ sudo bash panasms-install.sh</code></pre></details>
 sudo panasms-tls enable /path/to/fullchain.pem /path/to/private-key.pem</code></pre>
 <p>Then open the same address and port using <code>https://</code>. Certificate renewal is the administrator's responsibility.</p>
 <h2 id="updates">Already have PaNasMs?</h2>
-<p>Use <strong>Settings → System updates</strong>. The fresh-install command refuses to replace an existing installation. Choose the Stable channel, check for updates and install. Finish active transfers first; open terminal sessions are closed during installation. Update installed modules when the panel requests it.</p>
+<p>Finish active transfers and save your work in the terminal. The update closes open terminal sessions. The installation command above only works on a new system.</p>
+<ol>
+  <li>Open <strong>Settings → System updates</strong>, select <strong>Stable</strong> and check for updates.</li>
+  <li>If you run Stable <strong>0.2.34 or earlier</strong>, install the <strong>0.2.35</strong> compatibility update first. When the panel returns, check for updates again.</li>
+  <li>Install the latest stable release. Update installed modules if the panel prompts you.</li>
+</ol>
 <p>Early development installations before 0.2.10 need a controlled migration to the new maintenance safeguards. Follow the <a href="https://github.com/PaNasMs/panasms/blob/main/documentation/system-updates.md">maintainer update documentation</a>; do not bypass maintenance checks or try to fix this by uninstalling your NAS.</p>
 <h2 id="help">If something does not work</h2>
 <ul><li><strong>Unsupported OS:</strong> use Debian 13 / Raspberry Pi OS 13, or Ubuntu 24.04 LTS on AMD64. Other Ubuntu releases and Ubuntu ARM64 are not enabled by this installer.</li><li><strong>Port is busy:</strong> choose another port using <code>--port</code>.</li><li><strong>Signature, checksum or catalog expiry error:</strong> check the NAS clock and internet connection. Do not disable verification.</li><li><strong>APT or startup failed:</strong> retain the terminal output. Packages and configuration may remain; fresh installation does not promise an automatic rollback. Repair the reported package problem before retrying.</li></ul>
